@@ -5,9 +5,9 @@
 can see and change by hand. A folder of raw clips becomes a finished 45-second video, a long
 recording becomes shorts, and motion graphics land on your words and on the beat.
 
-https://github.com/user-attachments/assets/35e9145a-4d0e-428b-a70d-8c6635012618
+https://github.com/user-attachments/assets/d9b2d48a-429b-4f27-8357-70607c8e1f3f
 
-*Showcase, with sound: made by Claude Code in Onano Studio. The motion graphic is written as code, around our own recordings and stock footage, with music and sound effects placed on Studio's timeline.*
+*Our demo, with sound: edited by Claude Code in Onano Studio from our own screen recordings and stock footage, with the captions, motion graphics and music on Studio's timeline.*
 
 ![A motion reel: kinetic type, a chart that counts up, a 3D knot and a waving character](onano/assets/showreel.gif)
 
